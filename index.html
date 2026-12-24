@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniFolio</title>
+    <style>
+        :root { --page: #f7f4ff; --card: #ffffff; --text: #1c1638; --purple: #6d28d9; }
+        body.dark { --page: #130f24; --card: #201a3a; --text: #efecff; --purple: #a78bfa; }
+
+        html { scroll-behavior: smooth; }
+        body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: var(--page); color: var(--text); text-align: center; line-height: 1.6; }
+
+        nav { position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 12px; background: var(--card); box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        nav a { color: var(--text); text-decoration: none; font-weight: 600; }
+        nav button { border: 1px solid var(--purple); background: none; color: var(--purple); border-radius: 20px; padding: 3px 12px; cursor: pointer; }
+
+        section { max-width: 800px; margin: auto; padding: 40px 16px; }
+        h1 { font-size: 44px; margin: 0; }
+        h2 { color: var(--purple); }
+        #typing { color: var(--purple); font-weight: bold; }
+
+        .btn { display: inline-block; margin: 6px; padding: 10px 22px; border-radius: 8px; border: 2px solid var(--purple); color: var(--purple); text-decoration: none; font-weight: bold; }
+        .fill { background: #6d28d9; border-color: #6d28d9; color: white; }
+
+        .boxes { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; }
+        .box { flex: 1; min-width: 210px; background: var(--card); padding: 8px 18px 16px; border-radius: 12px; box-shadow: 0 4px 16px rgba(60,20,140,0.1); }
+        .box a { color: var(--purple); font-weight: bold; }
+
+
+        .mern { color: var(--purple); font-weight: bold; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button onclick="document.body.classList.toggle('dark')">Dark mode</button>
+    </nav>
+
+    <section id="home">
+        <h1>Hi, I'm Shubham</h1>
+        <p>I like turning ideas into web pages and apps.</p>
+        <a class="btn fill" href="#projects">See what I made</a>
+        <a class="btn" href="#contact">Get in touch</a>
+    </section>
+
+    <section id="projects">
+        <h2>Things I've built</h2>
+        <div class="boxes">
+            <div class="box"><h3>VBS</h3><p>A banking app built with Java and MySQL. You can deposit and withdraw money, and a daily limit controls how much can be taken out.</p><a href="https://github.com/shubhamshinde2026/VBS1.git">GitHub</a></div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>A bit about me</h2>
+        <div class="boxes">
+            <div class="box"><h3>Studying</h3><p>Pursuing B.E. in Computer Engineering web development and databases</p></div>
+            <div class="box"><h3>Learning now</h3><p><span class="mern">MERN stack</span>, one small project at a time.</p></div>
+            <div class="box"><h3>Certificate</h3><p>Python Programming</p><a href="Screenshot 2026-08-06 001417.png">View</a></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <a class="btn fill" href="mailto:shubhamshinde2007hanamant@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/shubham-shinde-26632a381/" target="_blank">LinkedIn</a>
+    </section>
+</body>
+</html>
